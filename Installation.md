@@ -1,5 +1,3 @@
-## Installation
-
 ``` bash
 composer require kiralyta/ntak-php
 ```
